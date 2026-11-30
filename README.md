@@ -49,7 +49,7 @@ Bachelor of Engineering (B.Eng.) in Computer Engineering
 
 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/adetunji-anjolaoluwa-aj-7a6a2a39b?utm_source=share_via&utm_content=profile&utm_medium=member_android]
 - Email: anjolaadetunji85@gmail.com
 
 ---
